@@ -1,4 +1,4 @@
-[Welcome to the el-klaeder wiki!](https://github.com/ibanknatoPrad/el-klaeder/wiki/Home/)
+[Welcome to the e-klaeder wiki!](https://github.com/ibanknatoPrad/el-klaeder/wiki/Home/)
 
 e-kläder based på regeneration av statiskt energeos till  lågvoltage strömm, för att tillladda olika gerätter ...
 
